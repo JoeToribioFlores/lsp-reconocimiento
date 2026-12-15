@@ -8,7 +8,7 @@ Tesis de la carrera de **Ingeniería de Sistemas e Inteligencia Artificial**, Un
 - **Autores:** Joe Alexis Toribio Flores y Fabricio Danniel Aguilar Chavez
 - **Asesor:** Jorge Gutiérrez Gutiérrez
 - **Dataset de preentrenamiento:** [Google ISLR en Kaggle](https://www.kaggle.com/competitions/asl-signs/data)
-- **Página web:** _(agregar aquí el enlace de Vercel)_
+- **Página web:** https://lsp-reconocimiento-web.vercel.app/
 
 ![Fotogramas de ejemplo con los puntos detectados por MediaPipe](docs/img/fotogramas_demo.png)
 
