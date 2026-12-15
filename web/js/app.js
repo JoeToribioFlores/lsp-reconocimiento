@@ -15,6 +15,13 @@ const mostrarError = m => { $("aviso").style.display = "grid"; $("aviso").textCo
 window.addEventListener("error", e => mostrarError(e.message));
 window.addEventListener("unhandledrejection", e => mostrarError(e.reason && e.reason.message ? e.reason.message : String(e.reason)));
 const MAXF = 150, MARGEN = 8;
+// cambio4: en celulares se usa MediaPipe Tasks (HolisticLandmarker); en la laptop, MediaPipe Holistic clásico.
+// Se puede forzar con ?motor=tasks o ?motor=clasico en la URL.
+const MOVIL = /Android|iPhone|iPad/i.test(navigator.userAgent);
+const MOTOR = new URLSearchParams(location.search).get("motor") || (MOVIL ? "tasks" : "clasico");
+const TASKS_VER = "1.3.0";
+let tareas = null, ultimoTs = 0;
+const tsMonotono = () => (ultimoTs = Math.max(ultimoTs + 1, Math.round(performance.now())));
 
 const umbral = () => parseFloat($("umbral").value);
 $("umbral").addEventListener("input", () => ($("vu").textContent = Math.round(umbral() * 100) + " %"));
@@ -67,19 +74,52 @@ function alResultado(r) {
   if (terminar) { grabando = false; $("grabando").style.display = "none"; clasificar(filas); filas = []; previos = []; }
 }
 
+// cambio5: convierte el resultado de Tasks al mismo formato del Holistic clásico
+function desdeTasks(r) {
+  const o = { poseLandmarks: r.poseLandmarks && r.poseLandmarks[0], leftHandLandmarks: r.leftHandLandmarks && r.leftHandLandmarks[0],
+              rightHandLandmarks: r.rightHandLandmarks && r.rightHandLandmarks[0] };
+  for (const k of Object.keys(o)) if (o[k] && !o[k].length) o[k] = undefined;
+  // si la mano "izquierda" está más cerca de la muñeca derecha del cuerpo (y al revés), se intercambian
+  const P = o.poseLandmarks, d = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  if (P && P[15] && P[16]) {
+    const L = o.leftHandLandmarks, R = o.rightHandLandmarks;
+    const malL = L && d(L[0], P[16]) < d(L[0], P[15]), malR = R && d(R[0], P[15]) < d(R[0], P[16]);
+    if ((L && R && malL && malR) || (L && !R && malL) || (R && !L && malR)) { o.leftHandLandmarks = R; o.rightHandLandmarks = L; }
+  }
+  return o;
+}
+
+async function iniciarTasks() {
+  const v = await import(`https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${TASKS_VER}/vision_bundle.mjs`);
+  const archivos = await v.FilesetResolver.forVisionTasks(`https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@${TASKS_VER}/wasm`);
+  tareas = await v.HolisticLandmarker.createFromOptions(archivos, {
+    baseOptions: { modelAssetPath: "https://storage.googleapis.com/mediapipe-models/holistic_landmarker/holistic_landmarker/float16/latest/holistic_landmarker.task", delegate: "CPU" },
+    runningMode: "VIDEO", minPoseDetectionConfidence: 0.5, minPosePresenceConfidence: 0.5, minHandLandmarksConfidence: 0.5
+  });
+}
+
+// cambio6: una sola función para procesar un frame con el motor elegido
+async function procesar(img) {
+  if (MOTOR === "tasks") alResultado(desdeTasks(tareas.detectForVideo(img, tsMonotono())));
+  else await holistic.send({ image: img });
+}
+const motorListo = () => (MOTOR === "tasks" ? !!tareas : !!holistic);
+async function iniciarMotor() {
+  const limite = new Promise((_, no) => setTimeout(() => no(new Error("MediaPipe no terminó de cargar en 90 s. Revisa la conexión.")), 90000));
+  await Promise.race([MOTOR === "tasks" ? iniciarTasks() : iniciarHolistic(), limite]);
+}
+
 async function iniciarHolistic() {
   holistic = new Holistic({ locateFile: f => `https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5.1675471629/${f}` });
   holistic.setOptions({ modelComplexity: 1, smoothLandmarks: true, refineFaceLandmarks: false, minDetectionConfidence: 0.5, minTrackingConfidence: 0.5 });
   holistic.onResults(alResultado);
-  // cambio2: límite de 90 s para la carga de MediaPipe, con mensaje si no termina
-  const limite = new Promise((_, no) => setTimeout(() => no(new Error("MediaPipe no terminó de cargar en 90 s. Revisa la conexión o prueba en Chrome.")), 90000));
-  await Promise.race([holistic.initialize(), limite]);
+  await holistic.initialize();
 }
 
 async function bucleCamara() {
   const v = $("video");
   const paso = async () => {
-    if (!modoArchivo && v.readyState >= 2) { ancho = v.videoWidth; alto = v.videoHeight; await holistic.send({ image: v }); }
+    if (!modoArchivo && v.readyState >= 2) { ancho = v.videoWidth; alto = v.videoHeight; await procesar(v); }
     requestAnimationFrame(paso);
   };
   paso();
@@ -92,7 +132,7 @@ $("bCam").addEventListener("click", async () => {
     const movil = /Android|iPhone|iPad/i.test(navigator.userAgent);
     const s = await navigator.mediaDevices.getUserMedia({ video: movil ? { facingMode: "user", width: { ideal: 640 }, height: { ideal: 480 } } : { width: 1280, height: 720 }, audio: false });
     const v = $("video"); v.srcObject = s; await v.play();
-    $("aviso").textContent = "Cargando MediaPipe (puede tardar hasta un minuto en el celular)…"; if (!holistic) await iniciarHolistic();
+    $("aviso").textContent = "Cargando MediaPipe (puede tardar hasta un minuto en el celular)…"; if (!motorListo()) await iniciarMotor();
     $("aviso").style.display = "none"; $("bModo").disabled = false; $("estado").textContent = "Listo. Haz una seña.";
     modoArchivo = false; $("vista").classList.remove("archivo"); bucleCamara();
   } catch (e) { $("aviso").textContent = "No se pudo usar la cámara: " + e.message; $("bCam").disabled = false; }
@@ -113,8 +153,8 @@ $("archivo").addEventListener("change", async e => {
   const v = $("video"); if (v.srcObject) { v.srcObject.getTracks().forEach(t => t.stop()); v.srcObject = null; }
   modoArchivo = true; $("vista").classList.add("archivo"); $("bCam").disabled = false; filas = [];
   $("aviso").style.display = "grid"; $("aviso").textContent = "Procesando el video…";
-  if (!holistic) await iniciarHolistic();
-  holistic.reset && holistic.reset();
+  if (!motorListo()) await iniciarMotor();
+  if (MOTOR !== "tasks" && holistic.reset) holistic.reset();
   v.src = URL.createObjectURL(f); v.muted = true;
   await new Promise(r => (v.onloadeddata = r));
   ancho = v.videoWidth; alto = v.videoHeight;
@@ -122,7 +162,7 @@ $("archivo").addEventListener("change", async e => {
   for (let i = 0; i < n; i++) {
     v.currentTime = Math.min(i / fps, v.duration - 0.001);
     await new Promise(r => (v.onseeked = r));
-    await holistic.send({ image: v });
+    await procesar(v);
     $("aviso").textContent = `Procesando el video… ${Math.round((i + 1) / n * 100)} %`;
   }
   $("aviso").style.display = "none";
@@ -133,6 +173,7 @@ $("archivo").addEventListener("change", async e => {
 
 $("grid").innerHTML = Object.entries(DESC).map(([c, d]) => `<div><b>${c.replace("_", " ")}</b>${d}</div>`).join("");
 
+$("tiempo").textContent = "Motor: " + (MOTOR === "tasks" ? "MediaPipe Tasks" : "MediaPipe Holistic");
 fetch("modelo/pesos.json").then(r => r.json()).then(p => { pesos = p; $("estado").textContent = "Modelo listo. Activa la cámara o prueba con un video."; })
   .catch(() => ($("estado").textContent = "No se pudo cargar el modelo."));
 }
