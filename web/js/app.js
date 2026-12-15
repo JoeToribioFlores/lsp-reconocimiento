@@ -18,7 +18,8 @@ const MAXF = 150, MARGEN = 8;
 // cambio4: en celulares se usa MediaPipe Tasks (HolisticLandmarker); en la laptop, MediaPipe Holistic clásico.
 // Se puede forzar con ?motor=tasks o ?motor=clasico en la URL.
 const MOVIL = /Android|iPhone|iPad/i.test(navigator.userAgent);
-const MOTOR = new URLSearchParams(location.search).get("motor") || (MOVIL ? "tasks" : "clasico");
+// cambio7: el motor por defecto vuelve a ser el Holistic clásico en todos los equipos (el validado contra Python)
+const MOTOR = new URLSearchParams(location.search).get("motor") || "clasico";
 const TASKS_VER = "1.3.0";
 let tareas = null, ultimoTs = 0;
 const tsMonotono = () => (ultimoTs = Math.max(ultimoTs + 1, Math.round(performance.now())));
