@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+# videos: no se publican
+*.mp4
+*.mov
+*.avi
+*.zip
