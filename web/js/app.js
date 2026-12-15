@@ -10,6 +10,10 @@ const DESC = {
 };
 let pesos = null, holistic = null, automatico = true, grabando = false, filas = [], previos = [], conMano = 0, sinMano = 0;
 let ancho = 4, alto = 3, modoArchivo = false, finVideo = null;
+// cambio1: mostrar en pantalla cualquier error (en el celular no se ve la consola)
+const mostrarError = m => { $("aviso").style.display = "grid"; $("aviso").textContent = "Error: " + m; };
+window.addEventListener("error", e => mostrarError(e.message));
+window.addEventListener("unhandledrejection", e => mostrarError(e.reason && e.reason.message ? e.reason.message : String(e.reason)));
 const MAXF = 150, MARGEN = 8;
 
 const umbral = () => parseFloat($("umbral").value);
@@ -67,7 +71,9 @@ async function iniciarHolistic() {
   holistic = new Holistic({ locateFile: f => `https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5.1675471629/${f}` });
   holistic.setOptions({ modelComplexity: 1, smoothLandmarks: true, refineFaceLandmarks: false, minDetectionConfidence: 0.5, minTrackingConfidence: 0.5 });
   holistic.onResults(alResultado);
-  await holistic.initialize();
+  // cambio2: límite de 90 s para la carga de MediaPipe, con mensaje si no termina
+  const limite = new Promise((_, no) => setTimeout(() => no(new Error("MediaPipe no terminó de cargar en 90 s. Revisa la conexión o prueba en Chrome.")), 90000));
+  await Promise.race([holistic.initialize(), limite]);
 }
 
 async function bucleCamara() {
@@ -82,9 +88,11 @@ async function bucleCamara() {
 $("bCam").addEventListener("click", async () => {
   $("bCam").disabled = true; $("aviso").textContent = "Pidiendo permiso para la cámara…";
   try {
-    const s = await navigator.mediaDevices.getUserMedia({ video: { width: 1280, height: 720 }, audio: false });
+    // cambio3: en el celular se pide la cámara frontal y una resolución más baja
+    const movil = /Android|iPhone|iPad/i.test(navigator.userAgent);
+    const s = await navigator.mediaDevices.getUserMedia({ video: movil ? { facingMode: "user", width: { ideal: 640 }, height: { ideal: 480 } } : { width: 1280, height: 720 }, audio: false });
     const v = $("video"); v.srcObject = s; await v.play();
-    $("aviso").textContent = "Cargando MediaPipe…"; if (!holistic) await iniciarHolistic();
+    $("aviso").textContent = "Cargando MediaPipe (puede tardar hasta un minuto en el celular)…"; if (!holistic) await iniciarHolistic();
     $("aviso").style.display = "none"; $("bModo").disabled = false; $("estado").textContent = "Listo. Haz una seña.";
     modoArchivo = false; $("vista").classList.remove("archivo"); bucleCamara();
   } catch (e) { $("aviso").textContent = "No se pudo usar la cámara: " + e.message; $("bCam").disabled = false; }
