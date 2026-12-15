@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Señas LSP: reconocimiento de palabras</title>
+<meta name="description" content="Sistema web que reconoce 15 palabras de la Lengua de Señas Peruana con la cámara del navegador, usando MediaPipe y una red neuronal recurrente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6472,#9aa4b2);--line:light-dark(#dfe3e8,#2a3039);--card:light-dark(#f6f8fa,#151a21);--azul:#0a5cff;--rojo:#e6261f;--ambar:#ffb400;--verde:#00a05a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--azul);color:#fff;padding:22px 16px}
+header .w{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+header h1{font-size:clamp(26px,4.5vw,40px)}
+header p{margin:0;opacity:.92;max-width:60ch}
+</style>
+<header><div class="w"><h1>Reconocimiento de palabras en LSP</h1><p>Haz una seña frente a la cámara: la página detecta tu cuerpo y tus manos y te dice qué palabra es.</p></div></header>
+
+<style>
+main{max-width:1200px;margin:0 auto;padding:18px 16px 40px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+.vista{position:relative;background:#000;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.vista video,.vista canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scaleX(-1)}
+.vista.archivo video,.vista.archivo canvas{transform:none}
+#aviso{position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:24px;background:rgba(0,0,0,.55)}
+#grabando{position:absolute;top:12px;right:12px;background:var(--rojo);color:#fff;font-weight:800;padding:4px 12px;border-radius:20px;display:none}
+.controles{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+.btn{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--azul);color:#fff;font-weight:800;cursor:pointer}
+.btn.sec{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+label.u{display:flex;align-items:center;gap:8px;font-size:15px}
+input[type=range]{width:140px}
+</style>
+<section>
+  <div class="vista" id="vista">
+    <video id="video" playsinline muted></video>
+    <canvas id="lienzo"></canvas>
+    <div id="aviso">Pulsa “Activar cámara” para empezar.<br>El video no sale de tu equipo: todo se procesa en tu navegador.</div>
+    <div id="grabando">● Seña</div>
+  </div>
+  <div class="controles">
+    <button class="btn" id="bCam">Activar cámara</button>
+    <button class="btn sec" id="bModo" disabled>Modo: automático</button>
+    <button class="btn sec" id="bManual" disabled>Empezar seña</button>
+    <label class="btn sec" style="display:flex;align-items:center;cursor:pointer">Probar con un video<input type="file" id="archivo" accept="video/*" hidden></label>
+    <label class="u">Confianza mínima <input type="range" id="umbral" min="0.3" max="0.95" step="0.05" value="0.6"> <b id="vu">60 %</b></label>
+  </div>
+</section>
+
+<style>
+aside{display:grid;gap:14px;align-content:start}
+.res{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+#palabra{font-size:clamp(40px,7vw,64px);font-weight:800;line-height:1;margin:6px 0}
+#conf{font-size:20px;font-weight:600}
+.estado{font-size:14px;color:var(--mute)}
+.barra{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:15px;margin-top:8px}
+.barra i{display:block;height:12px;border-radius:6px;background:var(--azul)}
+.barra .f{background:var(--line);border-radius:6px}
+ol{margin:6px 0 0;padding-left:20px;max-height:180px;overflow:auto;font-size:15px}
+</style>
+<aside>
+  <div class="res">
+    <div class="estado" id="estado">Cargando el modelo…</div>
+    <div id="palabra">—</div>
+    <div id="conf"></div>
+    <div id="top3"></div>
+    <div class="estado" id="tiempo"></div>
+  </div>
+  <div class="res">
+    <h3 style="font-size:18px">Cómo usarla</h3>
+    <ol style="max-height:none">
+      <li>Colócate de la cintura a la cabeza, con buena luz.</li>
+      <li>Baja las manos fuera de la cámara.</li>
+      <li>Sube las manos, haz la seña y vuelve a bajarlas.</li>
+      <li>Al bajarlas aparece la palabra y su porcentaje.</li>
+    </ol>
+  </div>
+  <div class="res"><h3 style="font-size:18px">Historial</h3><ol id="hist"></ol></div>
+</aside>
+</main>
+
+<style>
+.clases{max-width:1200px;margin:0 auto;padding:0 16px 48px}
+.clases h2{font-size:28px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px}
+.grid div{border:1px solid var(--line);border-left:5px solid var(--verde);border-radius:8px;padding:10px 12px;font-size:14px}
+.grid b{display:block;font-size:17px}
+footer{border-top:1px solid var(--line);padding:18px 16px;color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="clases"><h2>Las 15 palabras que reconoce</h2><div class="grid" id="grid"></div></section>
+<footer>Tesis de Ingeniería de Sistemas e Inteligencia Artificial, UPAO, 2026. Joe Alexis Toribio Flores y Fabricio Danniel Aguilar Chavez. Asesor: Jorge Gutiérrez Gutiérrez.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5.1675471629/holistic.js" crossorigin="anonymous"></script>
+<script src="js/preprocesamiento.js"></script>
+<script src="js/modelo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
