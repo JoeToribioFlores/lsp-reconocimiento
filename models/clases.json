@@ -1,0 +1,23 @@
+{
+ "clases": [
+  "ABRIR",
+  "ABURRIDO",
+  "AGUA",
+  "AMIGO",
+  "AYUDAR",
+  "BIEN",
+  "CASA",
+  "CHAU",
+  "DONDE",
+  "ENTENDER",
+  "ESPERAR",
+  "GRACIAS",
+  "HOLA",
+  "HOMBRE",
+  "LO_SIENTO"
+ ],
+ "T": 48,
+ "features": 198,
+ "mediapipe_model_complexity": 1,
+ "etapa": 2
+}

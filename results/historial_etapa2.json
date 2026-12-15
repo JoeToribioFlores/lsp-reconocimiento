@@ -1,0 +1,2506 @@
+{
+"etapa": 2,
+"epocas": 500,
+"historial": [
+{
+"epoca": 1,
+"val_loss": 0.1888,
+"val_accuracy": 1.0
+},
+{
+"epoca": 2,
+"val_loss": 0.1875,
+"val_accuracy": 1.0
+},
+{
+"epoca": 3,
+"val_loss": 0.1865,
+"val_accuracy": 1.0
+},
+{
+"epoca": 4,
+"val_loss": 0.1865,
+"val_accuracy": 1.0
+},
+{
+"epoca": 5,
+"val_loss": 0.1835,
+"val_accuracy": 1.0
+},
+{
+"epoca": 6,
+"val_loss": 0.1825,
+"val_accuracy": 1.0
+},
+{
+"epoca": 7,
+"val_loss": 0.1823,
+"val_accuracy": 1.0
+},
+{
+"epoca": 8,
+"val_loss": 0.181,
+"val_accuracy": 1.0
+},
+{
+"epoca": 9,
+"val_loss": 0.1806,
+"val_accuracy": 1.0
+},
+{
+"epoca": 10,
+"val_loss": 0.1794,
+"val_accuracy": 1.0
+},
+{
+"epoca": 11,
+"val_loss": 0.181,
+"val_accuracy": 1.0
+},
+{
+"epoca": 12,
+"val_loss": 0.1811,
+"val_accuracy": 1.0
+},
+{
+"epoca": 13,
+"val_loss": 0.1796,
+"val_accuracy": 1.0
+},
+{
+"epoca": 14,
+"val_loss": 0.1795,
+"val_accuracy": 1.0
+},
+{
+"epoca": 15,
+"val_loss": 0.1797,
+"val_accuracy": 1.0
+},
+{
+"epoca": 16,
+"val_loss": 0.1784,
+"val_accuracy": 1.0
+},
+{
+"epoca": 17,
+"val_loss": 0.1773,
+"val_accuracy": 1.0
+},
+{
+"epoca": 18,
+"val_loss": 0.1765,
+"val_accuracy": 1.0
+},
+{
+"epoca": 19,
+"val_loss": 0.1752,
+"val_accuracy": 1.0
+},
+{
+"epoca": 20,
+"val_loss": 0.1742,
+"val_accuracy": 1.0
+},
+{
+"epoca": 21,
+"val_loss": 0.1744,
+"val_accuracy": 1.0
+},
+{
+"epoca": 22,
+"val_loss": 0.1737,
+"val_accuracy": 1.0
+},
+{
+"epoca": 23,
+"val_loss": 0.172,
+"val_accuracy": 1.0
+},
+{
+"epoca": 24,
+"val_loss": 0.1713,
+"val_accuracy": 1.0
+},
+{
+"epoca": 25,
+"val_loss": 0.1712,
+"val_accuracy": 1.0
+},
+{
+"epoca": 26,
+"val_loss": 0.1704,
+"val_accuracy": 1.0
+},
+{
+"epoca": 27,
+"val_loss": 0.1698,
+"val_accuracy": 1.0
+},
+{
+"epoca": 28,
+"val_loss": 0.169,
+"val_accuracy": 1.0
+},
+{
+"epoca": 29,
+"val_loss": 0.1689,
+"val_accuracy": 1.0
+},
+{
+"epoca": 30,
+"val_loss": 0.1683,
+"val_accuracy": 1.0
+},
+{
+"epoca": 31,
+"val_loss": 0.1677,
+"val_accuracy": 1.0
+},
+{
+"epoca": 32,
+"val_loss": 0.1679,
+"val_accuracy": 1.0
+},
+{
+"epoca": 33,
+"val_loss": 0.1682,
+"val_accuracy": 1.0
+},
+{
+"epoca": 34,
+"val_loss": 0.1674,
+"val_accuracy": 1.0
+},
+{
+"epoca": 35,
+"val_loss": 0.1663,
+"val_accuracy": 1.0
+},
+{
+"epoca": 36,
+"val_loss": 0.1661,
+"val_accuracy": 1.0
+},
+{
+"epoca": 37,
+"val_loss": 0.1659,
+"val_accuracy": 1.0
+},
+{
+"epoca": 38,
+"val_loss": 0.1656,
+"val_accuracy": 1.0
+},
+{
+"epoca": 39,
+"val_loss": 0.1665,
+"val_accuracy": 1.0
+},
+{
+"epoca": 40,
+"val_loss": 0.1675,
+"val_accuracy": 1.0
+},
+{
+"epoca": 41,
+"val_loss": 0.1676,
+"val_accuracy": 1.0
+},
+{
+"epoca": 42,
+"val_loss": 0.1662,
+"val_accuracy": 1.0
+},
+{
+"epoca": 43,
+"val_loss": 0.1636,
+"val_accuracy": 1.0
+},
+{
+"epoca": 44,
+"val_loss": 0.1638,
+"val_accuracy": 1.0
+},
+{
+"epoca": 45,
+"val_loss": 0.1644,
+"val_accuracy": 1.0
+},
+{
+"epoca": 46,
+"val_loss": 0.1637,
+"val_accuracy": 1.0
+},
+{
+"epoca": 47,
+"val_loss": 0.1631,
+"val_accuracy": 1.0
+},
+{
+"epoca": 48,
+"val_loss": 0.1636,
+"val_accuracy": 1.0
+},
+{
+"epoca": 49,
+"val_loss": 0.1634,
+"val_accuracy": 1.0
+},
+{
+"epoca": 50,
+"val_loss": 0.1628,
+"val_accuracy": 1.0
+},
+{
+"epoca": 51,
+"val_loss": 0.1621,
+"val_accuracy": 1.0
+},
+{
+"epoca": 52,
+"val_loss": 0.1611,
+"val_accuracy": 1.0
+},
+{
+"epoca": 53,
+"val_loss": 0.1609,
+"val_accuracy": 1.0
+},
+{
+"epoca": 54,
+"val_loss": 0.1612,
+"val_accuracy": 1.0
+},
+{
+"epoca": 55,
+"val_loss": 0.1607,
+"val_accuracy": 1.0
+},
+{
+"epoca": 56,
+"val_loss": 0.1613,
+"val_accuracy": 1.0
+},
+{
+"epoca": 57,
+"val_loss": 0.1603,
+"val_accuracy": 1.0
+},
+{
+"epoca": 58,
+"val_loss": 0.1595,
+"val_accuracy": 1.0
+},
+{
+"epoca": 59,
+"val_loss": 0.1589,
+"val_accuracy": 1.0
+},
+{
+"epoca": 60,
+"val_loss": 0.1583,
+"val_accuracy": 1.0
+},
+{
+"epoca": 61,
+"val_loss": 0.158,
+"val_accuracy": 1.0
+},
+{
+"epoca": 62,
+"val_loss": 0.1575,
+"val_accuracy": 1.0
+},
+{
+"epoca": 63,
+"val_loss": 0.1575,
+"val_accuracy": 1.0
+},
+{
+"epoca": 64,
+"val_loss": 0.1572,
+"val_accuracy": 1.0
+},
+{
+"epoca": 65,
+"val_loss": 0.157,
+"val_accuracy": 1.0
+},
+{
+"epoca": 66,
+"val_loss": 0.157,
+"val_accuracy": 1.0
+},
+{
+"epoca": 67,
+"val_loss": 0.1569,
+"val_accuracy": 1.0
+},
+{
+"epoca": 68,
+"val_loss": 0.1559,
+"val_accuracy": 1.0
+},
+{
+"epoca": 69,
+"val_loss": 0.1552,
+"val_accuracy": 1.0
+},
+{
+"epoca": 70,
+"val_loss": 0.1547,
+"val_accuracy": 1.0
+},
+{
+"epoca": 71,
+"val_loss": 0.1547,
+"val_accuracy": 1.0
+},
+{
+"epoca": 72,
+"val_loss": 0.1548,
+"val_accuracy": 1.0
+},
+{
+"epoca": 73,
+"val_loss": 0.1549,
+"val_accuracy": 1.0
+},
+{
+"epoca": 74,
+"val_loss": 0.1549,
+"val_accuracy": 1.0
+},
+{
+"epoca": 75,
+"val_loss": 0.1525,
+"val_accuracy": 1.0
+},
+{
+"epoca": 76,
+"val_loss": 0.1521,
+"val_accuracy": 1.0
+},
+{
+"epoca": 77,
+"val_loss": 0.1518,
+"val_accuracy": 1.0
+},
+{
+"epoca": 78,
+"val_loss": 0.1519,
+"val_accuracy": 1.0
+},
+{
+"epoca": 79,
+"val_loss": 0.1519,
+"val_accuracy": 1.0
+},
+{
+"epoca": 80,
+"val_loss": 0.1519,
+"val_accuracy": 1.0
+},
+{
+"epoca": 81,
+"val_loss": 0.1526,
+"val_accuracy": 1.0
+},
+{
+"epoca": 82,
+"val_loss": 0.1531,
+"val_accuracy": 1.0
+},
+{
+"epoca": 83,
+"val_loss": 0.1531,
+"val_accuracy": 1.0
+},
+{
+"epoca": 84,
+"val_loss": 0.1525,
+"val_accuracy": 1.0
+},
+{
+"epoca": 85,
+"val_loss": 0.1524,
+"val_accuracy": 1.0
+},
+{
+"epoca": 86,
+"val_loss": 0.1521,
+"val_accuracy": 1.0
+},
+{
+"epoca": 87,
+"val_loss": 0.1521,
+"val_accuracy": 1.0
+},
+{
+"epoca": 88,
+"val_loss": 0.1524,
+"val_accuracy": 1.0
+},
+{
+"epoca": 89,
+"val_loss": 0.1519,
+"val_accuracy": 1.0
+},
+{
+"epoca": 90,
+"val_loss": 0.152,
+"val_accuracy": 1.0
+},
+{
+"epoca": 91,
+"val_loss": 0.1514,
+"val_accuracy": 1.0
+},
+{
+"epoca": 92,
+"val_loss": 0.1515,
+"val_accuracy": 1.0
+},
+{
+"epoca": 93,
+"val_loss": 0.151,
+"val_accuracy": 1.0
+},
+{
+"epoca": 94,
+"val_loss": 0.1506,
+"val_accuracy": 1.0
+},
+{
+"epoca": 95,
+"val_loss": 0.1502,
+"val_accuracy": 1.0
+},
+{
+"epoca": 96,
+"val_loss": 0.1501,
+"val_accuracy": 1.0
+},
+{
+"epoca": 97,
+"val_loss": 0.1497,
+"val_accuracy": 1.0
+},
+{
+"epoca": 98,
+"val_loss": 0.1496,
+"val_accuracy": 1.0
+},
+{
+"epoca": 99,
+"val_loss": 0.1493,
+"val_accuracy": 1.0
+},
+{
+"epoca": 100,
+"val_loss": 0.1491,
+"val_accuracy": 1.0
+},
+{
+"epoca": 101,
+"val_loss": 0.1489,
+"val_accuracy": 1.0
+},
+{
+"epoca": 102,
+"val_loss": 0.1484,
+"val_accuracy": 1.0
+},
+{
+"epoca": 103,
+"val_loss": 0.1479,
+"val_accuracy": 1.0
+},
+{
+"epoca": 104,
+"val_loss": 0.1477,
+"val_accuracy": 1.0
+},
+{
+"epoca": 105,
+"val_loss": 0.1474,
+"val_accuracy": 1.0
+},
+{
+"epoca": 106,
+"val_loss": 0.147,
+"val_accuracy": 1.0
+},
+{
+"epoca": 107,
+"val_loss": 0.1467,
+"val_accuracy": 1.0
+},
+{
+"epoca": 108,
+"val_loss": 0.1467,
+"val_accuracy": 1.0
+},
+{
+"epoca": 109,
+"val_loss": 0.1468,
+"val_accuracy": 1.0
+},
+{
+"epoca": 110,
+"val_loss": 0.147,
+"val_accuracy": 1.0
+},
+{
+"epoca": 111,
+"val_loss": 0.1469,
+"val_accuracy": 1.0
+},
+{
+"epoca": 112,
+"val_loss": 0.1465,
+"val_accuracy": 1.0
+},
+{
+"epoca": 113,
+"val_loss": 0.1466,
+"val_accuracy": 1.0
+},
+{
+"epoca": 114,
+"val_loss": 0.1462,
+"val_accuracy": 1.0
+},
+{
+"epoca": 115,
+"val_loss": 0.1461,
+"val_accuracy": 1.0
+},
+{
+"epoca": 116,
+"val_loss": 0.1466,
+"val_accuracy": 1.0
+},
+{
+"epoca": 117,
+"val_loss": 0.1469,
+"val_accuracy": 1.0
+},
+{
+"epoca": 118,
+"val_loss": 0.1466,
+"val_accuracy": 1.0
+},
+{
+"epoca": 119,
+"val_loss": 0.1464,
+"val_accuracy": 1.0
+},
+{
+"epoca": 120,
+"val_loss": 0.1458,
+"val_accuracy": 1.0
+},
+{
+"epoca": 121,
+"val_loss": 0.146,
+"val_accuracy": 1.0
+},
+{
+"epoca": 122,
+"val_loss": 0.1458,
+"val_accuracy": 1.0
+},
+{
+"epoca": 123,
+"val_loss": 0.1456,
+"val_accuracy": 1.0
+},
+{
+"epoca": 124,
+"val_loss": 0.1456,
+"val_accuracy": 1.0
+},
+{
+"epoca": 125,
+"val_loss": 0.1456,
+"val_accuracy": 1.0
+},
+{
+"epoca": 126,
+"val_loss": 0.1452,
+"val_accuracy": 1.0
+},
+{
+"epoca": 127,
+"val_loss": 0.145,
+"val_accuracy": 1.0
+},
+{
+"epoca": 128,
+"val_loss": 0.1455,
+"val_accuracy": 1.0
+},
+{
+"epoca": 129,
+"val_loss": 0.1457,
+"val_accuracy": 1.0
+},
+{
+"epoca": 130,
+"val_loss": 0.1463,
+"val_accuracy": 1.0
+},
+{
+"epoca": 131,
+"val_loss": 0.1461,
+"val_accuracy": 1.0
+},
+{
+"epoca": 132,
+"val_loss": 0.1453,
+"val_accuracy": 1.0
+},
+{
+"epoca": 133,
+"val_loss": 0.1452,
+"val_accuracy": 1.0
+},
+{
+"epoca": 134,
+"val_loss": 0.1456,
+"val_accuracy": 1.0
+},
+{
+"epoca": 135,
+"val_loss": 0.1463,
+"val_accuracy": 1.0
+},
+{
+"epoca": 136,
+"val_loss": 0.1481,
+"val_accuracy": 1.0
+},
+{
+"epoca": 137,
+"val_loss": 0.148,
+"val_accuracy": 1.0
+},
+{
+"epoca": 138,
+"val_loss": 0.1477,
+"val_accuracy": 1.0
+},
+{
+"epoca": 139,
+"val_loss": 0.1471,
+"val_accuracy": 1.0
+},
+{
+"epoca": 140,
+"val_loss": 0.1464,
+"val_accuracy": 1.0
+},
+{
+"epoca": 141,
+"val_loss": 0.1454,
+"val_accuracy": 1.0
+},
+{
+"epoca": 142,
+"val_loss": 0.1453,
+"val_accuracy": 1.0
+},
+{
+"epoca": 143,
+"val_loss": 0.1454,
+"val_accuracy": 1.0
+},
+{
+"epoca": 144,
+"val_loss": 0.1452,
+"val_accuracy": 1.0
+},
+{
+"epoca": 145,
+"val_loss": 0.1447,
+"val_accuracy": 1.0
+},
+{
+"epoca": 146,
+"val_loss": 0.1444,
+"val_accuracy": 1.0
+},
+{
+"epoca": 147,
+"val_loss": 0.1442,
+"val_accuracy": 1.0
+},
+{
+"epoca": 148,
+"val_loss": 0.1441,
+"val_accuracy": 1.0
+},
+{
+"epoca": 149,
+"val_loss": 0.1437,
+"val_accuracy": 1.0
+},
+{
+"epoca": 150,
+"val_loss": 0.1435,
+"val_accuracy": 1.0
+},
+{
+"epoca": 151,
+"val_loss": 0.1432,
+"val_accuracy": 1.0
+},
+{
+"epoca": 152,
+"val_loss": 0.1432,
+"val_accuracy": 1.0
+},
+{
+"epoca": 153,
+"val_loss": 0.1429,
+"val_accuracy": 1.0
+},
+{
+"epoca": 154,
+"val_loss": 0.1426,
+"val_accuracy": 1.0
+},
+{
+"epoca": 155,
+"val_loss": 0.1427,
+"val_accuracy": 1.0
+},
+{
+"epoca": 156,
+"val_loss": 0.1428,
+"val_accuracy": 1.0
+},
+{
+"epoca": 157,
+"val_loss": 0.1426,
+"val_accuracy": 1.0
+},
+{
+"epoca": 158,
+"val_loss": 0.1423,
+"val_accuracy": 1.0
+},
+{
+"epoca": 159,
+"val_loss": 0.1421,
+"val_accuracy": 1.0
+},
+{
+"epoca": 160,
+"val_loss": 0.1421,
+"val_accuracy": 1.0
+},
+{
+"epoca": 161,
+"val_loss": 0.1418,
+"val_accuracy": 1.0
+},
+{
+"epoca": 162,
+"val_loss": 0.1418,
+"val_accuracy": 1.0
+},
+{
+"epoca": 163,
+"val_loss": 0.1417,
+"val_accuracy": 1.0
+},
+{
+"epoca": 164,
+"val_loss": 0.1419,
+"val_accuracy": 1.0
+},
+{
+"epoca": 165,
+"val_loss": 0.1419,
+"val_accuracy": 1.0
+},
+{
+"epoca": 166,
+"val_loss": 0.1421,
+"val_accuracy": 1.0
+},
+{
+"epoca": 167,
+"val_loss": 0.142,
+"val_accuracy": 1.0
+},
+{
+"epoca": 168,
+"val_loss": 0.1418,
+"val_accuracy": 1.0
+},
+{
+"epoca": 169,
+"val_loss": 0.1416,
+"val_accuracy": 1.0
+},
+{
+"epoca": 170,
+"val_loss": 0.1417,
+"val_accuracy": 1.0
+},
+{
+"epoca": 171,
+"val_loss": 0.1414,
+"val_accuracy": 1.0
+},
+{
+"epoca": 172,
+"val_loss": 0.1411,
+"val_accuracy": 1.0
+},
+{
+"epoca": 173,
+"val_loss": 0.141,
+"val_accuracy": 1.0
+},
+{
+"epoca": 174,
+"val_loss": 0.141,
+"val_accuracy": 1.0
+},
+{
+"epoca": 175,
+"val_loss": 0.1407,
+"val_accuracy": 1.0
+},
+{
+"epoca": 176,
+"val_loss": 0.1411,
+"val_accuracy": 1.0
+},
+{
+"epoca": 177,
+"val_loss": 0.1415,
+"val_accuracy": 1.0
+},
+{
+"epoca": 178,
+"val_loss": 0.1415,
+"val_accuracy": 1.0
+},
+{
+"epoca": 179,
+"val_loss": 0.1417,
+"val_accuracy": 1.0
+},
+{
+"epoca": 180,
+"val_loss": 0.1416,
+"val_accuracy": 1.0
+},
+{
+"epoca": 181,
+"val_loss": 0.1419,
+"val_accuracy": 1.0
+},
+{
+"epoca": 182,
+"val_loss": 0.1416,
+"val_accuracy": 1.0
+},
+{
+"epoca": 183,
+"val_loss": 0.1418,
+"val_accuracy": 1.0
+},
+{
+"epoca": 184,
+"val_loss": 0.1408,
+"val_accuracy": 1.0
+},
+{
+"epoca": 185,
+"val_loss": 0.14,
+"val_accuracy": 1.0
+},
+{
+"epoca": 186,
+"val_loss": 0.1394,
+"val_accuracy": 1.0
+},
+{
+"epoca": 187,
+"val_loss": 0.1393,
+"val_accuracy": 1.0
+},
+{
+"epoca": 188,
+"val_loss": 0.139,
+"val_accuracy": 1.0
+},
+{
+"epoca": 189,
+"val_loss": 0.1389,
+"val_accuracy": 1.0
+},
+{
+"epoca": 190,
+"val_loss": 0.1392,
+"val_accuracy": 1.0
+},
+{
+"epoca": 191,
+"val_loss": 0.1393,
+"val_accuracy": 1.0
+},
+{
+"epoca": 192,
+"val_loss": 0.1392,
+"val_accuracy": 1.0
+},
+{
+"epoca": 193,
+"val_loss": 0.1391,
+"val_accuracy": 1.0
+},
+{
+"epoca": 194,
+"val_loss": 0.1393,
+"val_accuracy": 1.0
+},
+{
+"epoca": 195,
+"val_loss": 0.1392,
+"val_accuracy": 1.0
+},
+{
+"epoca": 196,
+"val_loss": 0.1393,
+"val_accuracy": 1.0
+},
+{
+"epoca": 197,
+"val_loss": 0.1392,
+"val_accuracy": 1.0
+},
+{
+"epoca": 198,
+"val_loss": 0.1397,
+"val_accuracy": 1.0
+},
+{
+"epoca": 199,
+"val_loss": 0.1395,
+"val_accuracy": 1.0
+},
+{
+"epoca": 200,
+"val_loss": 0.1391,
+"val_accuracy": 1.0
+},
+{
+"epoca": 201,
+"val_loss": 0.1389,
+"val_accuracy": 1.0
+},
+{
+"epoca": 202,
+"val_loss": 0.1391,
+"val_accuracy": 1.0
+},
+{
+"epoca": 203,
+"val_loss": 0.1392,
+"val_accuracy": 1.0
+},
+{
+"epoca": 204,
+"val_loss": 0.1389,
+"val_accuracy": 1.0
+},
+{
+"epoca": 205,
+"val_loss": 0.1388,
+"val_accuracy": 1.0
+},
+{
+"epoca": 206,
+"val_loss": 0.1389,
+"val_accuracy": 1.0
+},
+{
+"epoca": 207,
+"val_loss": 0.139,
+"val_accuracy": 1.0
+},
+{
+"epoca": 208,
+"val_loss": 0.139,
+"val_accuracy": 1.0
+},
+{
+"epoca": 209,
+"val_loss": 0.1391,
+"val_accuracy": 1.0
+},
+{
+"epoca": 210,
+"val_loss": 0.139,
+"val_accuracy": 1.0
+},
+{
+"epoca": 211,
+"val_loss": 0.1389,
+"val_accuracy": 1.0
+},
+{
+"epoca": 212,
+"val_loss": 0.1387,
+"val_accuracy": 1.0
+},
+{
+"epoca": 213,
+"val_loss": 0.1387,
+"val_accuracy": 1.0
+},
+{
+"epoca": 214,
+"val_loss": 0.1386,
+"val_accuracy": 1.0
+},
+{
+"epoca": 215,
+"val_loss": 0.1386,
+"val_accuracy": 1.0
+},
+{
+"epoca": 216,
+"val_loss": 0.1384,
+"val_accuracy": 1.0
+},
+{
+"epoca": 217,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 218,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 219,
+"val_loss": 0.1384,
+"val_accuracy": 1.0
+},
+{
+"epoca": 220,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 221,
+"val_loss": 0.1382,
+"val_accuracy": 1.0
+},
+{
+"epoca": 222,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 223,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 224,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 225,
+"val_loss": 0.1384,
+"val_accuracy": 1.0
+},
+{
+"epoca": 226,
+"val_loss": 0.1383,
+"val_accuracy": 1.0
+},
+{
+"epoca": 227,
+"val_loss": 0.1382,
+"val_accuracy": 1.0
+},
+{
+"epoca": 228,
+"val_loss": 0.1381,
+"val_accuracy": 1.0
+},
+{
+"epoca": 229,
+"val_loss": 0.1381,
+"val_accuracy": 1.0
+},
+{
+"epoca": 230,
+"val_loss": 0.138,
+"val_accuracy": 1.0
+},
+{
+"epoca": 231,
+"val_loss": 0.1379,
+"val_accuracy": 1.0
+},
+{
+"epoca": 232,
+"val_loss": 0.1378,
+"val_accuracy": 1.0
+},
+{
+"epoca": 233,
+"val_loss": 0.1375,
+"val_accuracy": 1.0
+},
+{
+"epoca": 234,
+"val_loss": 0.1373,
+"val_accuracy": 1.0
+},
+{
+"epoca": 235,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 236,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 237,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 238,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 239,
+"val_loss": 0.1373,
+"val_accuracy": 1.0
+},
+{
+"epoca": 240,
+"val_loss": 0.1371,
+"val_accuracy": 1.0
+},
+{
+"epoca": 241,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 242,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 243,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 244,
+"val_loss": 0.1369,
+"val_accuracy": 1.0
+},
+{
+"epoca": 245,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 246,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 247,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 248,
+"val_loss": 0.1374,
+"val_accuracy": 1.0
+},
+{
+"epoca": 249,
+"val_loss": 0.1372,
+"val_accuracy": 1.0
+},
+{
+"epoca": 250,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 251,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 252,
+"val_loss": 0.137,
+"val_accuracy": 1.0
+},
+{
+"epoca": 253,
+"val_loss": 0.1368,
+"val_accuracy": 1.0
+},
+{
+"epoca": 254,
+"val_loss": 0.1367,
+"val_accuracy": 1.0
+},
+{
+"epoca": 255,
+"val_loss": 0.1366,
+"val_accuracy": 1.0
+},
+{
+"epoca": 256,
+"val_loss": 0.1364,
+"val_accuracy": 1.0
+},
+{
+"epoca": 257,
+"val_loss": 0.1366,
+"val_accuracy": 1.0
+},
+{
+"epoca": 258,
+"val_loss": 0.1366,
+"val_accuracy": 1.0
+},
+{
+"epoca": 259,
+"val_loss": 0.1369,
+"val_accuracy": 1.0
+},
+{
+"epoca": 260,
+"val_loss": 0.1368,
+"val_accuracy": 1.0
+},
+{
+"epoca": 261,
+"val_loss": 0.1368,
+"val_accuracy": 1.0
+},
+{
+"epoca": 262,
+"val_loss": 0.1368,
+"val_accuracy": 1.0
+},
+{
+"epoca": 263,
+"val_loss": 0.1367,
+"val_accuracy": 1.0
+},
+{
+"epoca": 264,
+"val_loss": 0.1367,
+"val_accuracy": 1.0
+},
+{
+"epoca": 265,
+"val_loss": 0.1366,
+"val_accuracy": 1.0
+},
+{
+"epoca": 266,
+"val_loss": 0.1365,
+"val_accuracy": 1.0
+},
+{
+"epoca": 267,
+"val_loss": 0.1365,
+"val_accuracy": 1.0
+},
+{
+"epoca": 268,
+"val_loss": 0.1364,
+"val_accuracy": 1.0
+},
+{
+"epoca": 269,
+"val_loss": 0.1363,
+"val_accuracy": 1.0
+},
+{
+"epoca": 270,
+"val_loss": 0.1362,
+"val_accuracy": 1.0
+},
+{
+"epoca": 271,
+"val_loss": 0.1362,
+"val_accuracy": 1.0
+},
+{
+"epoca": 272,
+"val_loss": 0.136,
+"val_accuracy": 1.0
+},
+{
+"epoca": 273,
+"val_loss": 0.136,
+"val_accuracy": 1.0
+},
+{
+"epoca": 274,
+"val_loss": 0.136,
+"val_accuracy": 1.0
+},
+{
+"epoca": 275,
+"val_loss": 0.136,
+"val_accuracy": 1.0
+},
+{
+"epoca": 276,
+"val_loss": 0.136,
+"val_accuracy": 1.0
+},
+{
+"epoca": 277,
+"val_loss": 0.1359,
+"val_accuracy": 1.0
+},
+{
+"epoca": 278,
+"val_loss": 0.1359,
+"val_accuracy": 1.0
+},
+{
+"epoca": 279,
+"val_loss": 0.1358,
+"val_accuracy": 1.0
+},
+{
+"epoca": 280,
+"val_loss": 0.1358,
+"val_accuracy": 1.0
+},
+{
+"epoca": 281,
+"val_loss": 0.1358,
+"val_accuracy": 1.0
+},
+{
+"epoca": 282,
+"val_loss": 0.1356,
+"val_accuracy": 1.0
+},
+{
+"epoca": 283,
+"val_loss": 0.1355,
+"val_accuracy": 1.0
+},
+{
+"epoca": 284,
+"val_loss": 0.1354,
+"val_accuracy": 1.0
+},
+{
+"epoca": 285,
+"val_loss": 0.1353,
+"val_accuracy": 1.0
+},
+{
+"epoca": 286,
+"val_loss": 0.1352,
+"val_accuracy": 1.0
+},
+{
+"epoca": 287,
+"val_loss": 0.1351,
+"val_accuracy": 1.0
+},
+{
+"epoca": 288,
+"val_loss": 0.135,
+"val_accuracy": 1.0
+},
+{
+"epoca": 289,
+"val_loss": 0.1349,
+"val_accuracy": 1.0
+},
+{
+"epoca": 290,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 291,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 292,
+"val_loss": 0.1347,
+"val_accuracy": 1.0
+},
+{
+"epoca": 293,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 294,
+"val_loss": 0.1347,
+"val_accuracy": 1.0
+},
+{
+"epoca": 295,
+"val_loss": 0.1347,
+"val_accuracy": 1.0
+},
+{
+"epoca": 296,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 297,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 298,
+"val_loss": 0.1349,
+"val_accuracy": 1.0
+},
+{
+"epoca": 299,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 300,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 301,
+"val_loss": 0.135,
+"val_accuracy": 1.0
+},
+{
+"epoca": 302,
+"val_loss": 0.1352,
+"val_accuracy": 1.0
+},
+{
+"epoca": 303,
+"val_loss": 0.1355,
+"val_accuracy": 1.0
+},
+{
+"epoca": 304,
+"val_loss": 0.1355,
+"val_accuracy": 1.0
+},
+{
+"epoca": 305,
+"val_loss": 0.1353,
+"val_accuracy": 1.0
+},
+{
+"epoca": 306,
+"val_loss": 0.1352,
+"val_accuracy": 1.0
+},
+{
+"epoca": 307,
+"val_loss": 0.1349,
+"val_accuracy": 1.0
+},
+{
+"epoca": 308,
+"val_loss": 0.1348,
+"val_accuracy": 1.0
+},
+{
+"epoca": 309,
+"val_loss": 0.1346,
+"val_accuracy": 1.0
+},
+{
+"epoca": 310,
+"val_loss": 0.1345,
+"val_accuracy": 1.0
+},
+{
+"epoca": 311,
+"val_loss": 0.1344,
+"val_accuracy": 1.0
+},
+{
+"epoca": 312,
+"val_loss": 0.1344,
+"val_accuracy": 1.0
+},
+{
+"epoca": 313,
+"val_loss": 0.1343,
+"val_accuracy": 1.0
+},
+{
+"epoca": 314,
+"val_loss": 0.1345,
+"val_accuracy": 1.0
+},
+{
+"epoca": 315,
+"val_loss": 0.1345,
+"val_accuracy": 1.0
+},
+{
+"epoca": 316,
+"val_loss": 0.1345,
+"val_accuracy": 1.0
+},
+{
+"epoca": 317,
+"val_loss": 0.1345,
+"val_accuracy": 1.0
+},
+{
+"epoca": 318,
+"val_loss": 0.1343,
+"val_accuracy": 1.0
+},
+{
+"epoca": 319,
+"val_loss": 0.1341,
+"val_accuracy": 1.0
+},
+{
+"epoca": 320,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 321,
+"val_loss": 0.1339,
+"val_accuracy": 1.0
+},
+{
+"epoca": 322,
+"val_loss": 0.1339,
+"val_accuracy": 1.0
+},
+{
+"epoca": 323,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 324,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 325,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 326,
+"val_loss": 0.1342,
+"val_accuracy": 1.0
+},
+{
+"epoca": 327,
+"val_loss": 0.1343,
+"val_accuracy": 1.0
+},
+{
+"epoca": 328,
+"val_loss": 0.1341,
+"val_accuracy": 1.0
+},
+{
+"epoca": 329,
+"val_loss": 0.1343,
+"val_accuracy": 1.0
+},
+{
+"epoca": 330,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 331,
+"val_loss": 0.134,
+"val_accuracy": 1.0
+},
+{
+"epoca": 332,
+"val_loss": 0.1341,
+"val_accuracy": 1.0
+},
+{
+"epoca": 333,
+"val_loss": 0.1343,
+"val_accuracy": 1.0
+},
+{
+"epoca": 334,
+"val_loss": 0.1342,
+"val_accuracy": 1.0
+},
+{
+"epoca": 335,
+"val_loss": 0.1341,
+"val_accuracy": 1.0
+},
+{
+"epoca": 336,
+"val_loss": 0.1339,
+"val_accuracy": 1.0
+},
+{
+"epoca": 337,
+"val_loss": 0.1339,
+"val_accuracy": 1.0
+},
+{
+"epoca": 338,
+"val_loss": 0.1338,
+"val_accuracy": 1.0
+},
+{
+"epoca": 339,
+"val_loss": 0.1338,
+"val_accuracy": 1.0
+},
+{
+"epoca": 340,
+"val_loss": 0.1336,
+"val_accuracy": 1.0
+},
+{
+"epoca": 341,
+"val_loss": 0.1336,
+"val_accuracy": 1.0
+},
+{
+"epoca": 342,
+"val_loss": 0.1336,
+"val_accuracy": 1.0
+},
+{
+"epoca": 343,
+"val_loss": 0.1335,
+"val_accuracy": 1.0
+},
+{
+"epoca": 344,
+"val_loss": 0.1335,
+"val_accuracy": 1.0
+},
+{
+"epoca": 345,
+"val_loss": 0.1335,
+"val_accuracy": 1.0
+},
+{
+"epoca": 346,
+"val_loss": 0.1335,
+"val_accuracy": 1.0
+},
+{
+"epoca": 347,
+"val_loss": 0.1334,
+"val_accuracy": 1.0
+},
+{
+"epoca": 348,
+"val_loss": 0.1333,
+"val_accuracy": 1.0
+},
+{
+"epoca": 349,
+"val_loss": 0.1329,
+"val_accuracy": 1.0
+},
+{
+"epoca": 350,
+"val_loss": 0.1327,
+"val_accuracy": 1.0
+},
+{
+"epoca": 351,
+"val_loss": 0.1327,
+"val_accuracy": 1.0
+},
+{
+"epoca": 352,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 353,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 354,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 355,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 356,
+"val_loss": 0.1327,
+"val_accuracy": 1.0
+},
+{
+"epoca": 357,
+"val_loss": 0.1327,
+"val_accuracy": 1.0
+},
+{
+"epoca": 358,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 359,
+"val_loss": 0.1326,
+"val_accuracy": 1.0
+},
+{
+"epoca": 360,
+"val_loss": 0.1323,
+"val_accuracy": 1.0
+},
+{
+"epoca": 361,
+"val_loss": 0.1323,
+"val_accuracy": 1.0
+},
+{
+"epoca": 362,
+"val_loss": 0.132,
+"val_accuracy": 1.0
+},
+{
+"epoca": 363,
+"val_loss": 0.1318,
+"val_accuracy": 1.0
+},
+{
+"epoca": 364,
+"val_loss": 0.1318,
+"val_accuracy": 1.0
+},
+{
+"epoca": 365,
+"val_loss": 0.1318,
+"val_accuracy": 1.0
+},
+{
+"epoca": 366,
+"val_loss": 0.1318,
+"val_accuracy": 1.0
+},
+{
+"epoca": 367,
+"val_loss": 0.1317,
+"val_accuracy": 1.0
+},
+{
+"epoca": 368,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 369,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 370,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 371,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 372,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 373,
+"val_loss": 0.1317,
+"val_accuracy": 1.0
+},
+{
+"epoca": 374,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 375,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 376,
+"val_loss": 0.1316,
+"val_accuracy": 1.0
+},
+{
+"epoca": 377,
+"val_loss": 0.1315,
+"val_accuracy": 1.0
+},
+{
+"epoca": 378,
+"val_loss": 0.1315,
+"val_accuracy": 1.0
+},
+{
+"epoca": 379,
+"val_loss": 0.1315,
+"val_accuracy": 1.0
+},
+{
+"epoca": 380,
+"val_loss": 0.1313,
+"val_accuracy": 1.0
+},
+{
+"epoca": 381,
+"val_loss": 0.1313,
+"val_accuracy": 1.0
+},
+{
+"epoca": 382,
+"val_loss": 0.1312,
+"val_accuracy": 1.0
+},
+{
+"epoca": 383,
+"val_loss": 0.1312,
+"val_accuracy": 1.0
+},
+{
+"epoca": 384,
+"val_loss": 0.1311,
+"val_accuracy": 1.0
+},
+{
+"epoca": 385,
+"val_loss": 0.1311,
+"val_accuracy": 1.0
+},
+{
+"epoca": 386,
+"val_loss": 0.1312,
+"val_accuracy": 1.0
+},
+{
+"epoca": 387,
+"val_loss": 0.1313,
+"val_accuracy": 1.0
+},
+{
+"epoca": 388,
+"val_loss": 0.1313,
+"val_accuracy": 1.0
+},
+{
+"epoca": 389,
+"val_loss": 0.1314,
+"val_accuracy": 1.0
+},
+{
+"epoca": 390,
+"val_loss": 0.1315,
+"val_accuracy": 1.0
+},
+{
+"epoca": 391,
+"val_loss": 0.1315,
+"val_accuracy": 1.0
+},
+{
+"epoca": 392,
+"val_loss": 0.1314,
+"val_accuracy": 1.0
+},
+{
+"epoca": 393,
+"val_loss": 0.1312,
+"val_accuracy": 1.0
+},
+{
+"epoca": 394,
+"val_loss": 0.1312,
+"val_accuracy": 1.0
+},
+{
+"epoca": 395,
+"val_loss": 0.1311,
+"val_accuracy": 1.0
+},
+{
+"epoca": 396,
+"val_loss": 0.131,
+"val_accuracy": 1.0
+},
+{
+"epoca": 397,
+"val_loss": 0.1311,
+"val_accuracy": 1.0
+},
+{
+"epoca": 398,
+"val_loss": 0.131,
+"val_accuracy": 1.0
+},
+{
+"epoca": 399,
+"val_loss": 0.1309,
+"val_accuracy": 1.0
+},
+{
+"epoca": 400,
+"val_loss": 0.1308,
+"val_accuracy": 1.0
+},
+{
+"epoca": 401,
+"val_loss": 0.1307,
+"val_accuracy": 1.0
+},
+{
+"epoca": 402,
+"val_loss": 0.1307,
+"val_accuracy": 1.0
+},
+{
+"epoca": 403,
+"val_loss": 0.1307,
+"val_accuracy": 1.0
+},
+{
+"epoca": 404,
+"val_loss": 0.1305,
+"val_accuracy": 1.0
+},
+{
+"epoca": 405,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 406,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 407,
+"val_loss": 0.1302,
+"val_accuracy": 1.0
+},
+{
+"epoca": 408,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 409,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 410,
+"val_loss": 0.1302,
+"val_accuracy": 1.0
+},
+{
+"epoca": 411,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 412,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 413,
+"val_loss": 0.1304,
+"val_accuracy": 1.0
+},
+{
+"epoca": 414,
+"val_loss": 0.1304,
+"val_accuracy": 1.0
+},
+{
+"epoca": 415,
+"val_loss": 0.1303,
+"val_accuracy": 1.0
+},
+{
+"epoca": 416,
+"val_loss": 0.1302,
+"val_accuracy": 1.0
+},
+{
+"epoca": 417,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 418,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 419,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 420,
+"val_loss": 0.13,
+"val_accuracy": 1.0
+},
+{
+"epoca": 421,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 422,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 423,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 424,
+"val_loss": 0.13,
+"val_accuracy": 1.0
+},
+{
+"epoca": 425,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 426,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 427,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 428,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 429,
+"val_loss": 0.1301,
+"val_accuracy": 1.0
+},
+{
+"epoca": 430,
+"val_loss": 0.13,
+"val_accuracy": 1.0
+},
+{
+"epoca": 431,
+"val_loss": 0.1298,
+"val_accuracy": 1.0
+},
+{
+"epoca": 432,
+"val_loss": 0.1297,
+"val_accuracy": 1.0
+},
+{
+"epoca": 433,
+"val_loss": 0.1297,
+"val_accuracy": 1.0
+},
+{
+"epoca": 434,
+"val_loss": 0.1298,
+"val_accuracy": 1.0
+},
+{
+"epoca": 435,
+"val_loss": 0.1299,
+"val_accuracy": 1.0
+},
+{
+"epoca": 436,
+"val_loss": 0.1299,
+"val_accuracy": 1.0
+},
+{
+"epoca": 437,
+"val_loss": 0.1299,
+"val_accuracy": 1.0
+},
+{
+"epoca": 438,
+"val_loss": 0.1298,
+"val_accuracy": 1.0
+},
+{
+"epoca": 439,
+"val_loss": 0.1297,
+"val_accuracy": 1.0
+},
+{
+"epoca": 440,
+"val_loss": 0.1295,
+"val_accuracy": 1.0
+},
+{
+"epoca": 441,
+"val_loss": 0.1295,
+"val_accuracy": 1.0
+},
+{
+"epoca": 442,
+"val_loss": 0.1294,
+"val_accuracy": 1.0
+},
+{
+"epoca": 443,
+"val_loss": 0.1295,
+"val_accuracy": 1.0
+},
+{
+"epoca": 444,
+"val_loss": 0.1295,
+"val_accuracy": 1.0
+},
+{
+"epoca": 445,
+"val_loss": 0.1294,
+"val_accuracy": 1.0
+},
+{
+"epoca": 446,
+"val_loss": 0.1294,
+"val_accuracy": 1.0
+},
+{
+"epoca": 447,
+"val_loss": 0.1293,
+"val_accuracy": 1.0
+},
+{
+"epoca": 448,
+"val_loss": 0.1293,
+"val_accuracy": 1.0
+},
+{
+"epoca": 449,
+"val_loss": 0.1292,
+"val_accuracy": 1.0
+},
+{
+"epoca": 450,
+"val_loss": 0.1292,
+"val_accuracy": 1.0
+},
+{
+"epoca": 451,
+"val_loss": 0.1291,
+"val_accuracy": 1.0
+},
+{
+"epoca": 452,
+"val_loss": 0.129,
+"val_accuracy": 1.0
+},
+{
+"epoca": 453,
+"val_loss": 0.129,
+"val_accuracy": 1.0
+},
+{
+"epoca": 454,
+"val_loss": 0.1289,
+"val_accuracy": 1.0
+},
+{
+"epoca": 455,
+"val_loss": 0.1288,
+"val_accuracy": 1.0
+},
+{
+"epoca": 456,
+"val_loss": 0.1288,
+"val_accuracy": 1.0
+},
+{
+"epoca": 457,
+"val_loss": 0.1287,
+"val_accuracy": 1.0
+},
+{
+"epoca": 458,
+"val_loss": 0.1287,
+"val_accuracy": 1.0
+},
+{
+"epoca": 459,
+"val_loss": 0.1286,
+"val_accuracy": 1.0
+},
+{
+"epoca": 460,
+"val_loss": 0.1286,
+"val_accuracy": 1.0
+},
+{
+"epoca": 461,
+"val_loss": 0.1286,
+"val_accuracy": 1.0
+},
+{
+"epoca": 462,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 463,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 464,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 465,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 466,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 467,
+"val_loss": 0.1284,
+"val_accuracy": 1.0
+},
+{
+"epoca": 468,
+"val_loss": 0.1284,
+"val_accuracy": 1.0
+},
+{
+"epoca": 469,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 470,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 471,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 472,
+"val_loss": 0.1284,
+"val_accuracy": 1.0
+},
+{
+"epoca": 473,
+"val_loss": 0.1286,
+"val_accuracy": 1.0
+},
+{
+"epoca": 474,
+"val_loss": 0.1287,
+"val_accuracy": 1.0
+},
+{
+"epoca": 475,
+"val_loss": 0.129,
+"val_accuracy": 1.0
+},
+{
+"epoca": 476,
+"val_loss": 0.1289,
+"val_accuracy": 1.0
+},
+{
+"epoca": 477,
+"val_loss": 0.1288,
+"val_accuracy": 1.0
+},
+{
+"epoca": 478,
+"val_loss": 0.1285,
+"val_accuracy": 1.0
+},
+{
+"epoca": 479,
+"val_loss": 0.1284,
+"val_accuracy": 1.0
+},
+{
+"epoca": 480,
+"val_loss": 0.1286,
+"val_accuracy": 1.0
+},
+{
+"epoca": 481,
+"val_loss": 0.1284,
+"val_accuracy": 1.0
+},
+{
+"epoca": 482,
+"val_loss": 0.1283,
+"val_accuracy": 1.0
+},
+{
+"epoca": 483,
+"val_loss": 0.1283,
+"val_accuracy": 1.0
+},
+{
+"epoca": 484,
+"val_loss": 0.1282,
+"val_accuracy": 1.0
+},
+{
+"epoca": 485,
+"val_loss": 0.1281,
+"val_accuracy": 1.0
+},
+{
+"epoca": 486,
+"val_loss": 0.1281,
+"val_accuracy": 1.0
+},
+{
+"epoca": 487,
+"val_loss": 0.1281,
+"val_accuracy": 1.0
+},
+{
+"epoca": 488,
+"val_loss": 0.128,
+"val_accuracy": 1.0
+},
+{
+"epoca": 489,
+"val_loss": 0.1279,
+"val_accuracy": 1.0
+},
+{
+"epoca": 490,
+"val_loss": 0.1279,
+"val_accuracy": 1.0
+},
+{
+"epoca": 491,
+"val_loss": 0.1279,
+"val_accuracy": 1.0
+},
+{
+"epoca": 492,
+"val_loss": 0.1279,
+"val_accuracy": 1.0
+},
+{
+"epoca": 493,
+"val_loss": 0.1279,
+"val_accuracy": 1.0
+},
+{
+"epoca": 494,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+},
+{
+"epoca": 495,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+},
+{
+"epoca": 496,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+},
+{
+"epoca": 497,
+"val_loss": 0.1277,
+"val_accuracy": 1.0
+},
+{
+"epoca": 498,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+},
+{
+"epoca": 499,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+},
+{
+"epoca": 500,
+"val_loss": 0.1278,
+"val_accuracy": 1.0
+}
+]
+}
